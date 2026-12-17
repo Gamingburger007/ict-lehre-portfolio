@@ -4,7 +4,7 @@ title: Lernportfolio
 
 ![[hero.svg]]
 
-<img class="portrait" src="assets/tim.jpg" alt="Tim Bürgin, Lernender ICT-Fachmann EFZ bei der Noser Young AG" />
+<img class="portrait" src="assets/tim-2026.jpg" alt="Tim Bürgin, Lernender ICT-Fachmann EFZ bei der Noser Young AG" />
 
 Willkommen in meinem Lernportfolio. Hier dokumentiere ich, was ich in meiner Lehre als **ICT-Fachmann EFZ** lerne: im Lehrbetrieb bei der **Noser Young AG** und in der Berufsschule an der **TBZ**. Die Notizen sind laufend ergänzt und verlinken sich gegenseitig, damit man Zusammenhänge schnell findet.
 
