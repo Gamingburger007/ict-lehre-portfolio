@@ -138,4 +138,4 @@ Weitere Unterlagen:
 - Kabel: de.wikipedia.org/wiki/Twisted-Pair-Kabel · Ethernet: de.wikipedia.org/wiki/Ethernet
 
 ## Siehe auch
-- [[Netzwerk (Modul 117)]]
+- [[index|Startseite]]

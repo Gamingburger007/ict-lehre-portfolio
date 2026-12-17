@@ -15,3 +15,4 @@ Betriebssysteme, Start, Lizenzen und virtuelle Maschinen.
 - [[Hinweise Dokumentgestaltung]] – wie eine Dokumentation sauber aussieht
 - [[Arbeitsplatzaufbau & IPv4-Netzwerkkonfiguration]] – Protokolle, zwei PCs verbinden, Kabel, WLAN, TCP und tracert
 - [[Firewall-Integration & Arbeitsplatzanalyse]] – OPNsense, Firewall-Zonen, Regeln und Ports
+- [[BitLocker – Datenlaufwerk verschlüsseln]] – Laufwerke mit BitLocker schützen

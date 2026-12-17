@@ -41,4 +41,5 @@ Wie Computer miteinander verbunden sind und kommunizieren.
 - [[Praxisauftrag VM-Netzwerk]] – zwei Windows-11-VMs verbinden, Ping und SMB-Freigabe
 - [[Hausaufgabe 02.11. – Benutzer, Gruppen & Berechtigungs-Matrix]] – Benutzer, Gruppen, Rechte, Freigaben und meine erste Berechtigungs-Matrix
 - [[Hausaufgabe 09.11. – IT-Dokumentation & Berechtigungs-Matrix]] – verbesserte Berechtigungs-Matrix und Aufbau einer IT-Dokumentation
+- [[Feedback LB2 – Netzwerkplan & Verkabelung]] – Rückmeldungen zur LB2
 - [[Reflexion Modul 117]] – was ich gelernt habe und was ich nächstes Mal anders mache

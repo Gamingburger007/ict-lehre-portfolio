@@ -16,6 +16,9 @@ flowchart LR
   PC --> SP["Schiebepuzzle"]:::noser2
   N --> G["Git"]:::noser2
   N --> NA["Administratives"]:::noser2
+  N --> UK["ÜK 313"]:::noser2
+  UK --> BD["Betriebsdokumentation"]:::noser2
+  N --> SUP["Support"]:::noser2
   T --> A["Administratives"]:::tbz2
   T --> M117["Netzwerk (M117)"]:::tbz2
   M117 --> BM["Berechtigungs-Matrix"]:::tbz2
